@@ -1,0 +1,26 @@
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+
+# Compiled lab binaries
+module-3-rocm-libraries/labs/lab3_gemm
+module-3-rocm-libraries/env/gemm_operations
+module-4-hip-programming/env/vector_add
+module-4-hip-programming/env/saxpy
+module-4-hip-programming/env/transpose
+module-4-hip-programming/env/gemm
+
+# Python / Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+notebooks/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
