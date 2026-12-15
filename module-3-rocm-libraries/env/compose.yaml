@@ -1,0 +1,19 @@
+services:
+  rocm-lab:
+    build: .
+    container_name: rocm-module3-lab
+    devices:
+      - /dev/kfd
+      - /dev/dri
+    group_add:
+      - video
+    cap_add:
+      - SYS_PTRACE
+    security_opt:
+      - seccomp:unconfined
+    ipc: host
+    shm_size: "8gb"
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/workspace
