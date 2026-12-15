@@ -15,7 +15,7 @@
 | 4 | **Be comfortable reading/editing basic C++ and Python** and using Jupyter notebooks | The only stated knowledge prerequisite. No prior GPU/ROCm/HIP/CUDA experience needed. | — |
 | 5 | **(Optional) Set up local tooling** to open the notebooks offline — run `scripts/setup-local-tooling.sh` | Lets you keep working after the event. | 10 min |
 
-**⚠️ Critical for this machine (Apple M4 Mac, macOS 26.7.1):** ROCm is **Linux (and limited Windows/WSL2) only** and requires an **AMD GPU**. There is **no ROCm for macOS / Apple Silicon**, and Docker on macOS runs in a VM with **no GPU passthrough**. So you cannot run the ROCm labs locally. Use **Path A (cloud)** below — that is the intended path for the in-person labs anyway.
+**⚠️ Critical on macOS / Apple Silicon:** ROCm is **Linux (and limited Windows/WSL2) only** and requires an **AMD GPU**. There is **no ROCm for macOS / Apple Silicon**, and Docker on macOS runs in a VM with **no GPU passthrough**. So you cannot run the ROCm labs locally. Use **Path A (cloud)** below — that is the intended path for the in-person labs anyway.
 
 ---
 
