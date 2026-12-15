@@ -101,3 +101,9 @@ cd module-4-hip-programming/env && docker build -t rocm-mod4-lab . && docker run
 - AMD AI Developer Program: <https://developer.amd.com/ai-developer-program/>
 
 > Figures such as peak PFLOPS and some memory-hierarchy bandwidths/latencies are from the slides and may be theoretical or approximate; they are labelled as such in the notes.
+
+---
+
+## License
+
+This repository is licensed under the **GNU General Public License v3.0** — see [`LICENSE`](LICENSE).
